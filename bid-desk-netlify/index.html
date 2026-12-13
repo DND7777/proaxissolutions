@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bid Desk: tenders found, forms filled</title>
+<meta name="description" content="Bid Desk matches South African government tenders to your business, keeps your compliance documents current and fills in your SBD forms.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav-wrap">
+  <nav class="nav container" aria-label="Main">
+    <a class="wordmark" href="index.html" aria-label="Bid Desk home">Bid Desk</a>
+    <div class="nav__links">
+      <a href="#how">How a bid moves</a>
+    </div>
+    <a class="btn btn--quiet btn--nav" href="app/index.html">Open the demo</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-head">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1 id="hero-head">Tenders found. Forms filled.</h1>
+        <p class="lead">Bid Desk matches tenders to your business and readies every SBD form.</p>
+        <div class="actions">
+          <a class="btn" href="app/index.html">Open the demo</a>
+          <a class="btn btn--quiet" href="#how">See how a bid moves</a>
+        </div>
+      </div>
+      <figure class="fig hero__fig">
+        <img src="img/bid.webp" width="1650" height="1350" alt="A Bid Desk bid in progress: 4 of 10 items ready, with SBD 1 and SBD 4 done and the missing company documents listed." fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="stage" id="how" aria-labelledby="s1">
+    <div class="container">
+      <div class="stage__head">
+        <h2 id="s1">1.0 Match the tender</h2>
+        <p class="lead">Every listing is checked against your categories and province, soonest closing first.</p>
+      </div>
+      <figure class="fig stage__wide">
+        <img src="img/tenders.webp" width="1920" height="1140" loading="lazy" alt="The Bid Desk tender list: sample tenders with their province, closing date and the reason each one fits.">
+      </figure>
+    </div>
+  </section>
+
+  <section class="stage stage--band" aria-labelledby="s2">
+    <div class="container">
+      <div class="stage__head">
+        <h2 id="s2">2.0 Keep the papers current</h2>
+        <p class="lead">Upload each document once. Bid Desk warns you thirty days before one expires.</p>
+      </div>
+      <div class="papers">
+        <table class="register">
+          <caption class="visually-hidden">Company documents Bid Desk keeps for every bid</caption>
+          <thead><tr><th scope="col">No.</th><th scope="col">Document</th><th scope="col">Expires</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">01</td><td>CIPC registration certificate</td><td>No</td></tr>
+            <tr><td class="mono">02</td><td>CSD registration report</td><td>Yes</td></tr>
+            <tr><td class="mono">03</td><td>SARS tax compliance status</td><td>Yes</td></tr>
+            <tr><td class="mono">04</td><td>B-BBEE certificate or EME affidavit</td><td>Yes</td></tr>
+            <tr><td class="mono">05</td><td>Bank confirmation letter</td><td>Yes</td></tr>
+          </tbody>
+        </table>
+        <figure class="fig papers__phone">
+          <img src="img/documents-phone.webp" width="780" height="1688" loading="lazy" alt="The documents screen on a phone, with an upload or take a photo button beside each document.">
+          <figcaption>Paper copy only? Photograph it with your phone.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="stage" aria-labelledby="s3">
+    <div class="container">
+      <div class="stage__head">
+        <h2 id="s3">3.0 Fill the forms once</h2>
+        <p class="lead">Your details flow into each form. You check and sign.</p>
+      </div>
+      <ol class="elevation" data-draw>
+        <li><span class="mono">SBD 1</span><h3>Invitation to bid</h3><p>Prefilled from your company details.</p></li>
+        <li><span class="mono">SBD 4</span><h3>Bidder’s disclosure</h3><p>Three yes or no questions.</p></li>
+        <li><span class="mono">SBD 6.1</span><h3>Preference points</h3><p>Tick the goals you can prove.</p></li>
+        <li><span class="mono">SBD 3.1</span><h3>Pricing schedule</h3><p>Totals and 15% VAT worked out.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="close" aria-labelledby="close-head">
+    <div class="container close__in">
+      <div class="close__text">
+        <h2 id="close-head">Try a bid from start to finish</h2>
+        <p class="lead">Sample tenders. Nothing you enter leaves your browser.</p>
+      </div>
+      <a class="btn" href="app/index.html">Open the demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__in">
+    <p class="wordmark wordmark--foot">Bid Desk</p>
+    <p>Built by Proaxis Solutions (Pty) Ltd, <a href="https://proaxissolutions.co.za">proaxissolutions.co.za</a>. Type: Chakra Petch and IBM Plex (SIL OFL).</p>
+  </div>
+</footer>
+
+<script>
+  const draw = document.querySelector('[data-draw]');
+  if (draw && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -15% 0px' });
+    draw.classList.add('will-draw'); io.observe(draw);
+  }
+</script>
+</body>
+</html>
