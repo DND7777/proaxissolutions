@@ -1,18 +1,22 @@
-# Bid Desk prototype — STATUS
+# Bid Desk — STATUS
 
-Goal: clickable investor demo of Bid Desk (Proaxis Solutions). Static site, no backend, Netlify Drop.
+**Last Updated:** 2026-12-13
+**Active App:** Claude Code (VS Code), branch `bid-desk-v1`
 
-## Built
-- [x] index.html — landing page (Blueprint theme, cyanotype sheet)
-- [x] app/ — working demo: Tenders (filters in URL), tender detail, Your documents (upload/photo, expiry dates, company details), My bids, bid checklist with SBD 1, SBD 4, SBD 6.1, SBD 3.1 pricing, mark handed in, outcome, print bid pack, Reset demo
-- [x] Data saved in browser localStorage only (key biddesk.demo.v1); sample tenders close relative to today
-- [x] Fonts self-hosted (fonts/), no external requests
-- [x] Hallmark sloplint: landing 0 FAIL (1 WARN dismissed), app 0 FAIL; full click-through tested headless
+## Completed (Phase A: real product, no accounts)
+- Live tenders: hourly `sync-tenders` (eTenders OCDS API → Netlify Blobs), `/api/tenders` (filter, search, paginate, detail), `/api/status`
+- OCDS mapping verified against real 2026 data (3,056 records): SAST times (eTenders labels them Z), 16 plain-language category groups, placeholder phones dropped, https-only document links
+- App: live list + detail (official docs, briefing, contact), company categories/province matching, editable SBD 3.1 rows and SBD 6.1 goals (80/20, 90/10), bid snapshot survives tender closing, delete bid
+- Data layer seam `public/app/api.js` (localStorage now, Supabase later); Your data page: export, import (validated), delete
+- Privacy notice + terms (POPIA, Phase A scope), 404, strict CSP (no inline JS/CSS), site moved to `public/`
+- Tests: 15 unit/integration (`npm test`), 6 Playwright E2E desktop + mobile (`npm run test:e2e`): all pass
 
 ## Decisions
-- Sample data clearly labelled SAMPLE/Example; uploads keep file name + size only, file contents never stored
-- Closing time 11:00 is a sample value
+- Sample-tender fallback dropped: an honest "still loading / try again" state instead of fake tenders
+- Snapshot in Blobs, not per-request eTenders calls: the API is slow and paged
+- Uploads stay metadata-only until Phase B storage exists
 
-## Next
-- Real backend (Supabase or TenderMatch SA) before any live user data
-- Real eTenders feed for matching
+## Next Step
+1. Netlify site (base dir `bid-desk-netlify`), deploy, confirm `/api/status` fills from the real eTenders API (not reachable from the dev PC)
+2. Attorney review of privacy.html / terms.html
+3. Phase B: Supabase (accounts, RLS, private file storage), Resend reminders, delete-account
