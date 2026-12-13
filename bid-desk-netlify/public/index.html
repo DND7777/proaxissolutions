@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="page.css">
-<script>document.documentElement.classList.add('js');</script>
+<script src="landing.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,7 +19,7 @@
     <div class="nav__links">
       <a href="#how">How a bid moves</a>
     </div>
-    <a class="btn btn--quiet btn--nav" href="app/index.html">Open the demo</a>
+    <a class="btn btn--quiet btn--nav" href="app/index.html">Find tenders</a>
   </nav>
 </header>
 
@@ -30,7 +30,7 @@
         <h1 id="hero-head">Tenders found. Forms filled.</h1>
         <p class="lead">Bid Desk matches tenders to your business and readies every SBD form.</p>
         <div class="actions">
-          <a class="btn" href="app/index.html">Open the demo</a>
+          <a class="btn" href="app/index.html">Find tenders</a>
           <a class="btn btn--quiet" href="#how">See how a bid moves</a>
         </div>
       </div>
@@ -44,7 +44,7 @@
     <div class="container">
       <div class="stage__head">
         <h2 id="s1">1.0 Match the tender</h2>
-        <p class="lead">Every listing is checked against your categories and province, soonest closing first.</p>
+        <p class="lead">Open tenders from the National Treasury eTenders portal, updated every hour and sorted by your categories, soonest closing first.</p>
       </div>
       <figure class="fig stage__wide">
         <img src="img/tenders.webp" width="1920" height="1140" loading="lazy" alt="The Bid Desk tender list: sample tenders with their province, closing date and the reason each one fits.">
@@ -56,7 +56,7 @@
     <div class="container">
       <div class="stage__head">
         <h2 id="s2">2.0 Keep the papers current</h2>
-        <p class="lead">Upload each document once. Bid Desk warns you thirty days before one expires.</p>
+        <p class="lead">Record each document once. Bid Desk warns you thirty days before one expires.</p>
       </div>
       <div class="papers">
         <table class="register">
@@ -96,10 +96,10 @@
   <section class="close" aria-labelledby="close-head">
     <div class="container close__in">
       <div class="close__text">
-        <h2 id="close-head">Try a bid from start to finish</h2>
-        <p class="lead">Sample tenders. Nothing you enter leaves your browser.</p>
+        <h2 id="close-head">Find your next tender</h2>
+        <p class="lead">Free while Bid Desk is in beta. Your company details stay on your device.</p>
       </div>
-      <a class="btn" href="app/index.html">Open the demo</a>
+      <a class="btn" href="app/index.html">Find tenders</a>
     </div>
   </section>
 </main>
@@ -107,16 +107,9 @@
 <footer class="footer">
   <div class="container footer__in">
     <p class="wordmark wordmark--foot">Bid Desk</p>
-    <p>Built by Proaxis Solutions (Pty) Ltd, <a href="https://proaxissolutions.co.za">proaxissolutions.co.za</a>. Type: Chakra Petch and IBM Plex (SIL OFL).</p>
+    <p>Built by Proaxis Solutions (Pty) Ltd, <a href="https://proaxissolutions.co.za">proaxissolutions.co.za</a>. Tender data: National Treasury eTenders (Open Data Commons PDDL). <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>. Type: Chakra Petch and IBM Plex (SIL OFL).</p>
   </div>
 </footer>
 
-<script>
-  const draw = document.querySelector('[data-draw]');
-  if (draw && 'IntersectionObserver' in window) {
-    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -15% 0px' });
-    draw.classList.add('will-draw'); io.observe(draw);
-  }
-</script>
 </body>
 </html>

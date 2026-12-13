@@ -104,3 +104,13 @@ a:not(.btn):hover { text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   .js .elevation.will-draw::before { transform: none; transition: none; }
 }
+
+/* ---------- legal and 404 pages ---------- */
+.legal { max-width: 78ch; padding-block: var(--space-2xl) var(--space-3xl); }
+.legal h1 { margin-bottom: var(--space-md); }
+.legal h2 { font-size: var(--text-xl); margin: var(--space-xl) 0 var(--space-sm); }
+.legal p, .legal li { margin-bottom: var(--space-sm); }
+.legal ul { padding-left: var(--space-lg); }
+.legal a:not(.btn) { color: inherit; }
+.legal .register { margin-block: var(--space-md); }
+.legal .btn + .btn { margin-left: var(--space-sm); }

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bid Desk: tenders, documents and bids</title>
+<meta name="description" content="Open South African government tenders matched to your business, your compliance documents tracked, and your SBD forms filled in.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="app.css">
+<link rel="modulepreload" href="api.js">
+<link rel="modulepreload" href="shared.js">
+<link rel="modulepreload" href="constants.js">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<p class="device-note">Your details are saved in this browser on this device only, until Bid Desk accounts launch. <a href="#account">Back up or move them</a>.</p>
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="wordmark" href="../index.html" aria-label="Bid Desk home">Bid Desk</a>
+    <nav class="topbar__nav" aria-label="Main">
+      <a href="#tenders" data-nav="tenders">Tenders</a>
+      <a href="#documents" data-nav="documents">Your documents</a>
+      <a href="#bids" data-nav="bids">My bids <span id="bid-count"></span></a>
+      <a href="#account" data-nav="account">Your data</a>
+    </nav>
+  </div>
+</header>
+<p class="store-error" id="store-error" role="alert" hidden>This browser is blocking saved data, so your changes will be lost when you close the tab. Bid Desk still works; use “Your data” to download a copy before you leave.</p>
+<main id="view" class="main" tabindex="-1">
+  <noscript><div class="empty"><h1>Turn on JavaScript</h1><p>Bid Desk needs JavaScript to run in your browser.</p></div></noscript>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
