@@ -1,0 +1,24 @@
+{
+  "name": "bid-desk",
+  "version": "1.0.0-beta.1",
+  "private": true,
+  "description": "Bid Desk: South African government tenders matched to your business, documents kept current, SBD forms filled in.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "netlify dev",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "test:e2e": "playwright test",
+    "mock:etenders": "node tests/mock-etenders.mjs",
+    "sync": "netlify functions:invoke sync-tenders --no-identity"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "netlify-cli": "^27.29.0"
+  }
+}

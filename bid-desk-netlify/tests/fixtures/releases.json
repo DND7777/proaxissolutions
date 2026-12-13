@@ -1,0 +1,3011 @@
+{
+ "note": "Derived from National Treasury eTenders OCDS data (PDDL) via data.open-contracting.org; contact details replaced with placeholders.",
+ "now": "2026-09-01T00:00:00+02:00",
+ "releases": [
+  {
+   "id": "ocds-9t57fa-146608-2026-02-06T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-02-06T00:00:00Z",
+   "ocid": "ocds-9t57fa-146608",
+   "buyer": {
+    "id": "59",
+    "name": "City of Cape Town"
+   },
+   "tender": {
+    "id": "146608",
+    "title": "151S/2025/26",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Electrical",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "dc7029cc-a77b-4edc-baad-1a3da76105ef",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=dc7029cc-a77b-4edc-baad-1a3da76105ef.zip&downloadedFileName=Notice%201.zip",
+      "title": "Notice 1.zip",
+      "format": "zip",
+      "language": "en",
+      "description": "Notice 1.zip",
+      "dateModified": "2026-02-10T07:42:55Z",
+      "documentType": "basic",
+      "datePublished": "2026-02-10T07:42:55Z"
+     }
+    ],
+    "description": "CITY OF CAPE TOWN WASTE TO ENERGY INDEPENDENT POWER PRODUCER (IPP) PROGRAM FOR EMBEDDED OR WHEELED GENERATION FOR A PERIOD OF 20 YEARS",
+    "tenderPeriod": {
+     "endDate": "2026-10-30T10:00:00Z",
+     "startDate": "2026-02-06T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 1",
+     "email": "buyer1@example.gov.za",
+     "telephoneNumber": "000-000-0000"
+    },
+    "briefingSession": {
+     "date": "2026-03-04T11:00:00Z",
+     "venue": "https://teams.microsoft.com/meet/35858783001880?p=JRzimBn4fCmJoyuHwB",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "59",
+     "name": "City of Cape Town"
+    },
+    "deliveryLocation": "Tender Distribution Office, 2nd Floor (Concourse Level), Civic Centre - 2nd Floor, Concourse Level, Civic Centre. - Cape Town - 8001",
+    "procurementMethod": "open",
+    "specialConditions": "Tender collection Fee: R200\r\nPlease note the full Tender document including the attachments can be downloaded via the City Portal:\r\nhttps://cityapps06.capetown.gov.za/TenderPortal/\r\nNote that this fee is not applicable to City Portal website downloads of the tender document. \r\nVENUE FOR SITE VISIT/CLARIFICATION MEETING:\r\nhttps://teams.microsoft.com/meet/35858783001880?p=JRzimBn4fCmJoyuHwB \r\nMeeting ID: 358 587 830 018 80\r\nPasscode: UZ9z3Bc6\r\n",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-150898-2026-03-13T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-03-13T00:00:00Z",
+   "ocid": "ocds-9t57fa-150898",
+   "buyer": {
+    "id": "26",
+    "name": "Basic Education"
+   },
+   "tender": {
+    "id": "150898",
+    "title": "DBE209",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Professional",
+    "province": "Gauteng",
+    "documents": [
+     {
+      "id": "01795a9a-4194-451e-b8f0-272d69d45100",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=01795a9a-4194-451e-b8f0-272d69d45100.pdf&downloadedFileName=Annexure%20C%20-%20Project%20Plan%20-%20Work%20Plan%20functionality%20rubric.pdf",
+      "title": "Annexure C - Project Plan - Work Plan functionality rubric.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Annexure C - Project Plan - Work Plan functionality rubric.pdf",
+      "dateModified": "2026-03-13T14:49:41Z",
+      "documentType": "basic",
+      "datePublished": "2026-03-13T14:49:41Z"
+     }
+    ],
+    "description": "APPOINTMENT OF A SERVICE PROVIDER OR CONSORTIUM OF SERVICE PROVIDERS FOR PROVISIONING OF SERVICES ON THE EARLY CHILDHOOD DEVELOPMENT NUTRITION SUPPORT PROGRAMME OF THE DEPARTMENT OF BASIC EDUCATION FOR A PERIOD OF THREE YEARS",
+    "tenderPeriod": {
+     "endDate": "2026-10-02T11:00:00Z",
+     "startDate": "2026-03-13T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 2",
+     "email": "buyer2@example.gov.za",
+     "telephoneNumber": "012 000 1001"
+    },
+    "briefingSession": {
+     "date": "2026-03-24T10:00:00Z",
+     "venue": "Microsoft Teams",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "26",
+     "name": "Basic Education"
+    },
+    "deliveryLocation": "222 Struben street - Pretoria - Pretoria - 0001",
+    "procurementMethod": "open",
+    "specialConditions": "Bidders who are interested in joining the session should send their email address to Tenders@dbe.gov.za, a day before the date of the session for logistics purposes. The due date is 23 March 2026.",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-154666-2026-04-24T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-04-24T00:00:00Z",
+   "ocid": "ocds-9t57fa-154666",
+   "buyer": {
+    "id": "667",
+    "name": "Transnet SOC Ltd"
+   },
+   "tender": {
+    "id": "154666",
+    "title": "TRIM STAP1W02 Huguenot",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Rental and leasing activities",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "ddb277c1-23d7-4832-9f02-0b666184130a",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=ddb277c1-23d7-4832-9f02-0b666184130a.zip&downloadedFileName=Addendum%20v2.zip",
+      "title": "Addendum v2.zip",
+      "format": "zip",
+      "language": "en",
+      "description": "Addendum v2.zip",
+      "dateModified": "2026-06-12T09:03:52Z",
+      "documentType": "basic",
+      "datePublished": "2026-06-12T09:03:52Z"
+     }
+    ],
+    "description": "For Leasing of the Transnet Rail Infrastructure Manager (TRIM) Station Precinct for a minimum period of ten (10) years.",
+    "tenderPeriod": {
+     "endDate": "2026-09-18T23:00:00Z",
+     "startDate": "2026-04-24T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 3",
+     "email": "buyer3@example.gov.za",
+     "telephoneNumber": "012 000 1002"
+    },
+    "briefingSession": {
+     "date": "2026-05-05T11:00:00Z",
+     "venue": "MS Teams",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "667",
+     "name": "Transnet SOC Ltd"
+    },
+    "deliveryLocation": "Huguenot - Western Cape - Western Cape, Huguenot - ",
+    "procurementMethod": "open",
+    "specialConditions": "There will be a non-compulsory briefing session for this transaction on the 05 May 2026 @ 11:00 am via MS Teams.\r\n\r\nPhase 1 Station RFP Briefing Session | Meeting-Join | Microsoft Teams \r\n\r\nAlternatively request for the briefing link from:  trimstations@transnet.net",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-154670-2026-04-24T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-04-24T00:00:00Z",
+   "ocid": "ocds-9t57fa-154670",
+   "buyer": {
+    "id": "667",
+    "name": "Transnet SOC Ltd"
+   },
+   "tender": {
+    "id": "154670",
+    "title": "TRIM STAP1W01 Dal Josafat",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Rental and leasing activities",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "ee179f2d-10b7-4c5b-b62d-02f1781b1449",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=ee179f2d-10b7-4c5b-b62d-02f1781b1449.pdf&downloadedFileName=Clarification%20Questions.pdf",
+      "title": "Clarification Questions.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Clarification Questions.pdf",
+      "dateModified": "2026-07-03T23:23:29Z",
+      "documentType": "basic",
+      "datePublished": "2026-07-03T23:23:29Z"
+     }
+    ],
+    "description": "For Leasing of the Transnet Rail Infrastructure Manager (TRIM) Station Precinct for a minimum period of ten (10) years.",
+    "tenderPeriod": {
+     "endDate": "2026-09-18T23:00:00Z",
+     "startDate": "2026-04-24T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 4",
+     "email": "buyer4@example.gov.za",
+     "telephoneNumber": "012 000 1003"
+    },
+    "briefingSession": {
+     "date": "2026-05-05T11:00:00Z",
+     "venue": "Microsoft Teams ",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "667",
+     "name": "Transnet SOC Ltd"
+    },
+    "deliveryLocation": "Dal Josafat - Western Cape - Western Cape, Dal Josafat - ",
+    "procurementMethod": "open",
+    "specialConditions": "There will be a non-compulsory briefing session for this transaction on the 05 May 2026 @ 11:00 am via MS Teams.\r\n\r\nPhase 1 Station RFP Briefing Session | Meeting-Join | Microsoft Teams \r\n\r\nAlternatively request for the briefing link from:  trimstations@transnet.net",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-154673-2026-04-24T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-04-24T00:00:00Z",
+   "ocid": "ocds-9t57fa-154673",
+   "buyer": {
+    "id": "667",
+    "name": "Transnet SOC Ltd"
+   },
+   "tender": {
+    "id": "154673",
+    "title": "TRIM STAP1W03 Bitterfontein",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Rental and leasing activities",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "41859a6e-282a-4bbc-b954-0b5c120a4c93",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=41859a6e-282a-4bbc-b954-0b5c120a4c93.pdf&downloadedFileName=Annexure%20F_Returnable%20Bid%20Response%20addendum.pdf",
+      "title": "Annexure F_Returnable Bid Response addendum.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Annexure F_Returnable Bid Response addendum.pdf",
+      "dateModified": "2026-05-19T15:47:44Z",
+      "documentType": "basic",
+      "datePublished": "2026-05-19T15:47:44Z"
+     }
+    ],
+    "description": "For Leasing of the Transnet Rail Infrastructure Manager (TRIM) Station Precinct for a minimum period of ten (10) years.",
+    "tenderPeriod": {
+     "endDate": "2026-09-18T23:00:00Z",
+     "startDate": "2026-04-24T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 5",
+     "email": "buyer5@example.gov.za",
+     "telephoneNumber": "012 000 1004"
+    },
+    "briefingSession": {
+     "date": "2026-05-05T11:00:00Z",
+     "venue": "Microsoft Teams ",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "667",
+     "name": "Transnet SOC Ltd"
+    },
+    "deliveryLocation": "Bitterfontein - Western Cape - Western Cape, Bitterfontein - ",
+    "procurementMethod": "open",
+    "specialConditions": "There will be a non-compulsory briefing session for this transaction on the 05 May 2026 @ 11:00 am via MS Teams.\r\n\r\nPhase 1 Station RFP Briefing Session | Meeting-Join | Microsoft Teams \r\n\r\nAlternatively request for the briefing link from:  trimstations@transnet.net",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-156183-2026-05-15T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-05-15T00:00:00Z",
+   "ocid": "ocds-9t57fa-156183",
+   "buyer": {
+    "id": "167",
+    "name": "ESKOM"
+   },
+   "tender": {
+    "id": "156183",
+    "title": "E2816GXMWP",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: General",
+    "province": "National",
+    "documents": [
+     {
+      "id": "c92f3fda-a82c-4d2c-9f08-0a9ec722acb3",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=c92f3fda-a82c-4d2c-9f08-0a9ec722acb3.pdf&downloadedFileName=Annexure%20O%20-%20Technical%20scoring%20for%20Air%20Heaters%20%20%28Cluster%201%20-%203%29%20and%20Fans%20%28Cluster%204%20to%206%29.pdf",
+      "title": "Annexure O - Technical scoring for Air Heaters  (Cluster 1 - 3) and Fans (Cluster 4 to 6).pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Annexure O - Technical scoring for Air Heaters  (Cluster 1 - 3) and Fans (Cluster 4 to 6).pdf",
+      "dateModified": "2026-05-16T10:07:21Z",
+      "documentType": "basic",
+      "datePublished": "2026-05-16T10:07:21Z"
+     }
+    ],
+    "description": "The provision of maintenance services and technical support on Regenerative Air Heaters and Auto Variable Pitch Axial Flow Fans and Centrifugal Fans for 14 (fourteen) Generation coal fired power stations on an “as and when required” basis for a period of 5 (five) years.",
+    "tenderPeriod": {
+     "endDate": "2026-09-18T10:00:00Z",
+     "startDate": "2026-05-15T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 6",
+     "email": "buyer6@example.gov.za",
+     "telephoneNumber": "000-000-0000"
+    },
+    "briefingSession": {
+     "date": "2026-06-04T10:00:00Z",
+     "venue": "Microsoft Teams",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "167",
+     "name": "ESKOM"
+    },
+    "deliveryLocation": "Eskom Megawatt Park - Sunninghill - Sandton - 2157",
+    "procurementMethod": "open",
+    "specialConditions": "None",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-156272-2026-05-15T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-05-15T00:00:00Z",
+   "ocid": "ocds-9t57fa-156272",
+   "buyer": {
+    "id": "667",
+    "name": "Transnet SOC Ltd"
+   },
+   "tender": {
+    "id": "156272",
+    "title": "HOAC-HO-57808",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Professional",
+    "province": "National",
+    "documents": [
+     {
+      "id": "4b78e4c4-142a-4b17-b21d-12cea1d45ed9",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=4b78e4c4-142a-4b17-b21d-12cea1d45ed9.pdf&downloadedFileName=HOAC%20HO%2057808%20Clarification%20Questions%20and%20Answers.pdf",
+      "title": "HOAC HO 57808 Clarification Questions and Answers.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "HOAC HO 57808 Clarification Questions and Answers.pdf",
+      "dateModified": "2026-06-12T08:52:27Z",
+      "documentType": "basic",
+      "datePublished": "2026-06-12T08:52:27Z"
+     }
+    ],
+    "description": "REQUEST FOR INFORMATION TO PARTICIPATE IN PARTNERSHIP OPPORTUNITIES ON THE B NETWORK RAILWAY LINES, INCLUDING BRANCH LINES FOR FREIGHT AND PASSENGER TRAINS, TO INFORM THE FRAMING OF THE PROBLEM STATEMENT FOR THE PURPOSE OF DESIGNING ONE OR MORE PROCUREMENT PROGRAMMES",
+    "tenderPeriod": {
+     "endDate": "2026-09-30T10:00:00Z",
+     "startDate": "2026-05-15T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 7",
+     "email": "buyer7@example.gov.za",
+     "telephoneNumber": "012 000 1006"
+    },
+    "briefingSession": {
+     "date": "2026-05-29T10:00:00Z",
+     "venue": "Teams",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "667",
+     "name": "Transnet SOC Ltd"
+    },
+    "deliveryLocation": "National - National - National - ",
+    "procurementMethod": "open",
+    "specialConditions": "A non-compulsory briefing session will be conducted on MS Teams on Friday 29 May 2026, at 10:00 am for a period of ± 1,5 hours. The briefing session will start punctually, and information will not be repeated for the benefit of Respondents joining late.\r\n\r\nMS Teams link: https://teams.microsoft.com/meet/365915263928133?p=EEPnDiNh7WKYj3tSmJ",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Information",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-157595-2026-05-29T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-05-29T00:00:00Z",
+   "ocid": "ocds-9t57fa-157595",
+   "buyer": {
+    "id": "167",
+    "name": "ESKOM"
+   },
+   "tender": {
+    "id": "157595",
+    "title": "E2994GXPOU",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Supplies: General",
+    "province": "National",
+    "documents": [
+     {
+      "id": "ccc8125a-bd7c-474e-b60e-082e238c39ce",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=ccc8125a-bd7c-474e-b60e-082e238c39ce.xls&downloadedFileName=Annexure%20C%2C%20D%20%26%20E_Local%20%26%20Imported%20Content%20Declaration%20Forms.xls",
+      "title": "Annexure C, D & E_Local & Imported Content Declaration Forms.xls",
+      "format": "xls",
+      "language": "en",
+      "description": "Annexure C, D & E_Local & Imported Content Declaration Forms.xls",
+      "dateModified": "2026-05-29T14:56:00Z",
+      "documentType": "basic",
+      "datePublished": "2026-05-29T14:56:00Z"
+     }
+    ],
+    "description": "SUPPLY AND DELIVERY OF PUMPS FOR 5 YEARS AT PEAKING OPERATING UNIT\r\nTender closing date extended to 15 September 2026",
+    "tenderPeriod": {
+     "endDate": "2026-09-15T10:00:00Z",
+     "startDate": "2026-05-29T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 8",
+     "email": "buyer8@example.gov.za",
+     "telephoneNumber": "012 000 1007"
+    },
+    "briefingSession": {
+     "date": "2026-06-17T11:00:00Z",
+     "venue": "Microsoft Teams Virtual Meeting ",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "167",
+     "name": "ESKOM"
+    },
+    "deliveryLocation": "Peaking Generation Sites National - National - various towns - 7570",
+    "procurementMethod": "open",
+    "specialConditions": "Good Day\r\n\r\nI am uploading and distributing Tender Bulletin information as soon as it is received. However, I encourage you to submit your tender responses for all items you are able to price, even if you are unable to provide pricing for every item. Where pricing is not available, you may apply a mark-up percentage option for those items. This approach helps ensure that evaluations are conducted fairly, consistently, and transparently, particularly in cases where all required information may not have been received before the Tender Submission deadline. Your participation, even with partial pricing, is therefore important and will be considered during the evaluation process.\r\n",
+    "mainProcurementCategory": "goods",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "goods"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-157678-2026-05-30T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-05-30T00:00:00Z",
+   "ocid": "ocds-9t57fa-157678",
+   "buyer": {
+    "id": "167",
+    "name": "ESKOM"
+   },
+   "tender": {
+    "id": "157678",
+    "title": "E2979GXPOU",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Supplies: General",
+    "province": "National",
+    "documents": [
+     {
+      "id": "833a2fb0-8f1f-4442-b533-066915f733c3",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=833a2fb0-8f1f-4442-b533-066915f733c3.zip&downloadedFileName=Attachment%207%20Quality%20Returnables.zip",
+      "title": "Attachment 7 Quality Returnables.zip",
+      "format": "zip",
+      "language": "en",
+      "description": "Attachment 7 Quality Returnables.zip",
+      "dateModified": "2026-05-30T13:03:44Z",
+      "documentType": "basic",
+      "datePublished": "2026-05-30T13:03:44Z"
+     }
+    ],
+    "description": "The supply and delivery of various valves and valve components on an “as and when” required basis for all Peaking Power Stations for a period of five (5) years\r\nNB - Clarification Posted 22.06.2026\r\nNB: The Tender Closing Date has been extended to 17 September 2026 at 10:00 (Extension No.3). Enquiry No. E2979GXPOU: The supply and delivery of various valves and valve components on an “as and when” required basis for all Peaking Power Stations for a period of five (5) years.\r\nNB - Technical Clarifications Posted 03.07.2026 refer attached document loaded \"Tender E2979GXPOU - Addendum - Technical Data Package\"\r\nNB - Technical Clarifications Posted 28.08.2026 refer attached document loaded \"Tender E2979GXPOU - Addendum - Technical Data Package Rev 2\"\r\nNB - Technical Clarifications Posted 04.09.2026 refer attached document loaded \"Tender E2979GXPOU - Addendum - Technical Data Package - Rev 3\"\r\nNB - Technical Clarifications Posted 11.09.2026 refer attached document loaded \"Tender E2979GXPOU - Addendum - Technical Data Package - Rev 4\" - Please note refer to Cover sheet of Addendum 4\r\nNB - Technical Clarifications Posted 16.09.2026 refer attached document loaded \"Tender E2979GXPOU Addendum 5 - FINAL\"",
+    "tenderPeriod": {
+     "endDate": "2026-09-17T10:00:00Z",
+     "startDate": "2026-05-30T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 9",
+     "email": "buyer9@example.gov.za",
+     "telephoneNumber": "012 000 1008"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "N/A",
+     "isSession": false,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "167",
+     "name": "ESKOM"
+    },
+    "deliveryLocation": "Various Peaking Stations - National  - National  - ",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "goods",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "goods"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-160484-2026-06-26T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-06-26T00:00:00Z",
+   "ocid": "ocds-9t57fa-160484",
+   "buyer": {
+    "id": "9",
+    "name": "Air Traffic and Navigation Services Company Limited"
+   },
+   "tender": {
+    "id": "160484",
+    "title": "ATNS/RFP01/06/2026/27/TIME_SYNC_Dis_2017_234",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Professional",
+    "province": "Gauteng",
+    "documents": [
+     {
+      "id": "90216581-b464-4ed9-8df4-15ccb61c7082",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=90216581-b464-4ed9-8df4-15ccb61c7082.xlsx&downloadedFileName=Volume%201C%20-%20Time%20Synchronisation.xlsx",
+      "title": "Volume 1C - Time Synchronisation.xlsx",
+      "format": "xlsx",
+      "language": "en",
+      "description": "Volume 1C - Time Synchronisation.xlsx",
+      "dateModified": "2026-06-26T20:41:58Z",
+      "documentType": "basic",
+      "datePublished": "2026-06-26T20:41:58Z"
+     }
+    ],
+    "description": "The appointment of a service provider for the supply, delivery, installation, commissioning, maintenance, and support of global navigation satellite system (GNSS) network time protocol (NTP) time clock synchronisation systems with a system lifecycle of fifteen (15)-years",
+    "tenderPeriod": {
+     "endDate": "2026-09-11T11:00:00Z",
+     "startDate": "2026-06-26T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 10",
+     "email": "buyer10@example.gov.za",
+     "telephoneNumber": "012 000 1009"
+    },
+    "briefingSession": {
+     "date": "2026-07-06T12:00:00Z",
+     "venue": "Platform: Microsoft Teams Meeting ID: 380 814 117 792 63 Passcode: 4jR9Ej9t",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "9",
+     "name": "Air Traffic and Navigation Services Company Limited"
+    },
+    "deliveryLocation": "ATNS Company Limited, Eastgate Office Park, Block C, South Boulevard Road, Bruma, 2298 BID SUBMISSIO - Bruma - Johannesburg - 2193",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-162667-2026-07-17T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-07-17T00:00:00Z",
+   "ocid": "ocds-9t57fa-162667",
+   "buyer": {
+    "id": "666",
+    "name": "Transnet National Ports Authority"
+   },
+   "tender": {
+    "id": "162667",
+    "title": "TNPA/2026/06/0004/114472/RFP",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Transportation and storage",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "1c38ed4f-9571-4801-8c27-3ae4fa6d747b",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=1c38ed4f-9571-4801-8c27-3ae4fa6d747b.pdf&downloadedFileName=Annexure%20D-%20Port%20of%20Cape%20Town%20Berthing%20_Policy.pdf",
+      "title": "Annexure D- Port of Cape Town Berthing _Policy.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Annexure D- Port of Cape Town Berthing _Policy.pdf",
+      "dateModified": "2026-07-17T11:49:25Z",
+      "documentType": "basic",
+      "datePublished": "2026-07-17T11:49:25Z"
+     }
+    ],
+    "description": "REQUEST FOR PROPOSAL FOR THE APPOINTMENT OF A TERMINAL OPERATOR TO DESIGN, FINANCE, OPERATE, MAINTAIN, REFURBISH, AND/OR CONSTRUCT AND TRANSFER A MULTI-PURPOSE TERMINAL (B-D BERTHS) FOR A TWENTY-FIVE (25)-YEAR CONCESSION PERIOD AT THE PORT OF CAPE TOWN.",
+    "tenderPeriod": {
+     "endDate": "2027-01-29T16:00:00Z",
+     "startDate": "2026-07-17T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 11",
+     "email": "buyer11@example.gov.za",
+     "telephoneNumber": "000-000-0000"
+    },
+    "briefingSession": {
+     "date": "2026-08-06T10:00:00Z",
+     "venue": "Meeting ID: 339 898 514 433 962, Passcode: 59Bq3db6",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "666",
+     "name": "Transnet National Ports Authority"
+    },
+    "deliveryLocation": "PORT OF CAPE TOWN  - Cape Town - PORT OF CAPE TOWN MULTI-PURPOSE TERMINAL - 8001",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-162756-2026-07-17T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-07-17T00:00:00Z",
+   "ocid": "ocds-9t57fa-162756",
+   "buyer": {
+    "id": "860",
+    "name": "Eskom National Transmission Company of South Africa"
+   },
+   "tender": {
+    "id": "162756",
+    "title": " E3109NTCSAMWP",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Administrative and support activities",
+    "province": "National",
+    "documents": [
+     {
+      "id": "ba1959e2-5a7e-4af5-b0a1-02354556ce0c",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=ba1959e2-5a7e-4af5-b0a1-02354556ce0c.pdf&downloadedFileName=Quality%20Requirements_Category%204%20Requirements-%20%20E3109NTCSAMWP%2024%20Jul%202026.pdf",
+      "title": "Quality Requirements_Category 4 Requirements-  E3109NTCSAMWP 24 Jul 2026.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Quality Requirements_Category 4 Requirements-  E3109NTCSAMWP 24 Jul 2026.pdf",
+      "dateModified": "2026-07-28T18:55:21Z",
+      "documentType": "basic",
+      "datePublished": "2026-07-28T18:55:21Z"
+     }
+    ],
+    "description": "NTCSA Industrialisation Consulting Services",
+    "tenderPeriod": {
+     "endDate": "2026-10-12T10:00:00Z",
+     "startDate": "2026-07-17T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 12",
+     "email": "buyer12@example.gov.za",
+     "telephoneNumber": "012 000 1011"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "https://teams.microsoft.com/meet/359426106981931?p=3xIz09KhfZomAfdoab",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "860",
+     "name": "Eskom National Transmission Company of South Africa"
+    },
+    "deliveryLocation": "Maxwell Drive - Sandton - Sandton - 2195",
+    "procurementMethod": "open",
+    "specialConditions": "Microsoft Teams meeting \r\nJoin: https://teams.microsoft.com/meet/359426106981931?p=3xIz09KhfZomAfdoab \r\n",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-163341-2026-07-24T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-07-24T00:00:00Z",
+   "ocid": "ocds-9t57fa-163341",
+   "buyer": {
+    "id": "59",
+    "name": "City of Cape Town"
+   },
+   "tender": {
+    "id": "163341",
+    "title": "26G/2026/27",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Manufacture of textiles",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "762f86db-595e-4930-8ec0-4abbbefd5b85",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=762f86db-595e-4930-8ec0-4abbbefd5b85.pdf&downloadedFileName=Medals%20%20Ribbon%20Specifications%20-%20Rev.%20June%202026%20%28002%29.pdf",
+      "title": "Medals  Ribbon Specifications - Rev. June 2026 (002).pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Medals  Ribbon Specifications - Rev. June 2026 (002).pdf",
+      "dateModified": "2026-08-25T07:51:07Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-25T07:51:07Z"
+     }
+    ],
+    "description": "THE SUPPLY AND DELIVERY OF STEP-OUT UNIFORM AND EQUIPMENT FOR THE SAFETY AND SECURITY DIRECTORATE",
+    "tenderPeriod": {
+     "endDate": "2026-09-23T10:00:00Z",
+     "startDate": "2026-07-24T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 13",
+     "email": "buyer13@example.gov.za",
+     "telephoneNumber": "012 000 1012"
+    },
+    "briefingSession": {
+     "date": "2026-08-05T09:30:00Z",
+     "venue": "Disaster Risk Management Centre, Auditorium, Address: Goodwood Traffic Department, Hugo Street, Rich",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "59",
+     "name": "City of Cape Town"
+    },
+    "deliveryLocation": "12 Hertzog Boulevard - 2nd floor Tender Distribution Office Civic Center - Cape Town - 8001",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "goods",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "goods"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-163347-2026-07-24T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-07-24T00:00:00Z",
+   "ocid": "ocds-9t57fa-163347",
+   "buyer": {
+    "id": "59",
+    "name": "City of Cape Town"
+   },
+   "tender": {
+    "id": "163347",
+    "title": "27P/2026/27",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Other service activities",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "f81a1bc5-c10b-4d66-88a8-00bffcea64d9",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=f81a1bc5-c10b-4d66-88a8-00bffcea64d9.pdf&downloadedFileName=Schedule%2025%20Preferences%20July%202026%20-27P-2026-27.pdf",
+      "title": "Schedule 25 Preferences July 2026 -27P-2026-27.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Schedule 25 Preferences July 2026 -27P-2026-27.pdf",
+      "dateModified": "2026-09-08T16:06:34Z",
+      "documentType": "basic",
+      "datePublished": "2026-09-08T16:06:34Z"
+     }
+    ],
+    "description": "CALL FOR PROPOSALS FOR THE SALE AND DEVELOPMENT OF REMAINDER OF ERF 36554, MILNERTON SITUATED AT 13 OYSTER STREET ANNANDALE FARM, CAPE TOWN",
+    "tenderPeriod": {
+     "endDate": "2026-10-21T10:00:00Z",
+     "startDate": "2026-07-24T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 14",
+     "email": "buyer14@example.gov.za",
+     "telephoneNumber": "012 000 1013"
+    },
+    "briefingSession": {
+     "date": "2026-07-28T10:00:00Z",
+     "venue": "13 Oyster Street, Annandale Farm",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "59",
+     "name": "City of Cape Town"
+    },
+    "deliveryLocation": "12 Hertzog Boulevard, Cape Town, 2nd Floor (Concourse Level) Civic Centre - Cape Town - City of Cape Town - 8000",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-163365-2026-07-24T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-07-24T00:00:00Z",
+   "ocid": "ocds-9t57fa-163365",
+   "buyer": {
+    "id": "705",
+    "name": "uThukela District Municipality"
+   },
+   "tender": {
+    "id": "163365",
+    "title": "005/2025-CES",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Activities of head offices; management consultancy activities",
+    "province": "KwaZulu-Natal",
+    "documents": [
+     {
+      "id": "edd71d46-6bcc-48d5-8b8a-c75e42038cec",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=edd71d46-6bcc-48d5-8b8a-c75e42038cec.pdf&downloadedFileName=THE%20PANEL%20OF%20CONSULTING%20ENGINEERS%20-%20TENDER%20DOCUMENT%20WITH%20NEW%20CLOSING%20DATE.pdf",
+      "title": "THE PANEL OF CONSULTING ENGINEERS - TENDER DOCUMENT WITH NEW CLOSING DATE.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "THE PANEL OF CONSULTING ENGINEERS - TENDER DOCUMENT WITH NEW CLOSING DATE.pdf",
+      "dateModified": "2026-08-25T11:26:07Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-25T11:26:07Z"
+     }
+    ],
+    "description": "THE PANEL OF CONSULTING ENGINEERS FOR THE PROVISION OF PROFESSIONAL SERVICES ON MUNICIPAL INFRASTRUCTURE PROJECTS FOR THE PERIOD OF 36 MONTHS",
+    "tenderPeriod": {
+     "endDate": "2026-09-10T12:00:00Z",
+     "startDate": "2026-07-24T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 15",
+     "email": "buyer15@example.gov.za",
+     "telephoneNumber": "012 000 1014"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "N/A",
+     "isSession": false,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "705",
+     "name": "uThukela District Municipality"
+    },
+    "deliveryLocation": "36 LYELL STREET - LADYSMITH - LADYSMITH - 3370",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-163368-2026-07-24T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-07-24T00:00:00Z",
+   "ocid": "ocds-9t57fa-163368",
+   "buyer": {
+    "id": "705",
+    "name": "uThukela District Municipality"
+   },
+   "tender": {
+    "id": "163368",
+    "title": "05/2025-CMS...",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Manufacture of chemicals and chemical products",
+    "province": "KwaZulu-Natal",
+    "documents": [
+     {
+      "id": "3387ea2c-8a5d-44f6-aaaf-9787770bc541",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=3387ea2c-8a5d-44f6-aaaf-9787770bc541.pdf&downloadedFileName=PANEL%20OF%20ACCREDITED%20SUPPLIERS%20TO%20SUPPLY%20AND%20DELIVER%20CHEMICALS%20FOR%20PURIFICATION%20OF%20WATER%20AND%20WASTE%20WATER%20OF%20UTHUKELA%20%281%29.pdf",
+      "title": "PANEL OF ACCREDITED SUPPLIERS TO SUPPLY AND DELIVER CHEMICALS FOR PURIFICATION OF WATER AND WASTE WATER OF UTHUKELA (1).pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "PANEL OF ACCREDITED SUPPLIERS TO SUPPLY AND DELIVER CHEMICALS FOR PURIFICATION OF WATER AND WASTE WATER OF UTHUKELA (1).pdf",
+      "dateModified": "2026-08-25T11:51:28Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-25T11:51:28Z"
+     }
+    ],
+    "description": "PANEL OF ACCREDITED SUPPLIES TO SUPPLY AND DELIVER CHEMICALS FOR PURIFICATION OF WATER AND WASTE WATER FOR A PERIOD OF 36 MONTHS",
+    "tenderPeriod": {
+     "endDate": "2026-09-10T12:00:00Z",
+     "startDate": "2026-07-24T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 16",
+     "email": "buyer16@example.gov.za",
+     "telephoneNumber": "000-000-0000"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "N/A",
+     "isSession": false,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "705",
+     "name": "uThukela District Municipality"
+    },
+    "deliveryLocation": "36 LYELL STREET - LADYSMITH - LADYSMITH - 3370",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "goods",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "goods"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-162623-2026-07-17T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-07-17T00:00:00Z",
+   "ocid": "ocds-9t57fa-162623",
+   "buyer": {
+    "id": "59",
+    "name": "City of Cape Town"
+   },
+   "tender": {
+    "id": "162623",
+    "title": "021S/2026/27",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: General",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "bbc88a22-5e85-427f-83ff-1f8dea9161dd",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=bbc88a22-5e85-427f-83ff-1f8dea9161dd.pdf&downloadedFileName=Replacement%20Page%2025%20Table%20B2%20Awards%20above%20R50%20mil%20%28VAT%20Inclusive%29.pdf",
+      "title": "Replacement Page 25 Table B2 Awards above R50 mil (VAT Inclusive).pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Replacement Page 25 Table B2 Awards above R50 mil (VAT Inclusive).pdf",
+      "dateModified": "2026-09-01T09:57:31Z",
+      "documentType": "basic",
+      "datePublished": "2026-09-01T09:57:31Z"
+     }
+    ],
+    "description": "SUPPLY, IMPLEMENTATION, MAINTENANCE AND SUPPORT OF A UNIFIED CHANNEL MANAGEMENT (CONTACT CENTRE) SOLUTION WITH INTEGRATED TELEPHONY FOR THE CITY OF CAPE TOWN EMERGENCY AND NON-EMERGENCY CONTACT CENTRES",
+    "tenderPeriod": {
+     "endDate": "2026-09-16T10:00:00Z",
+     "startDate": "2026-07-17T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 17",
+     "email": "buyer17@example.gov.za",
+     "telephoneNumber": "012 000 1016"
+    },
+    "briefingSession": {
+     "date": "2026-08-17T09:00:00Z",
+     "venue": "Meeting Room D, Podium Block, 5th floor, Civic Centre, 12 Hertzog Boulevard, Cape Town. Or Microsoft",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "59",
+     "name": "City of Cape Town"
+    },
+    "deliveryLocation": "12 Hertzog Boulevard, Civic Centre - Cape Town - Cape Town - 8000",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-162628-2026-07-17T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-07-17T00:00:00Z",
+   "ocid": "ocds-9t57fa-162628",
+   "buyer": {
+    "id": "860",
+    "name": "Eskom National Transmission Company of South Africa"
+   },
+   "tender": {
+    "id": "162628",
+    "title": "E3244NTCSAMWP",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Construction",
+    "province": "Gauteng",
+    "documents": [
+     {
+      "id": "6b96dc0e-e06c-43c1-a3be-0a06eb2ef1bb",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=6b96dc0e-e06c-43c1-a3be-0a06eb2ef1bb.pdf&downloadedFileName=Tender%20Questions%20and%20Answers%20for%20RFQ%20no%20E3244NTCSAMWP.pdf",
+      "title": "Tender Questions and Answers for RFQ no E3244NTCSAMWP.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Tender Questions and Answers for RFQ no E3244NTCSAMWP.pdf",
+      "dateModified": "2026-07-23T12:28:11Z",
+      "documentType": "basic",
+      "datePublished": "2026-07-23T12:28:11Z"
+     },
+     {
+      "id": "5d4034a8-d7c0-4250-8adb-ba72ab868b17",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=5d4034a8-d7c0-4250-8adb-ba72ab868b17.pdf&downloadedFileName=Tender%20Questions%20and%20Answers%20for%20RFQ%20no%20E3244NTCSAMWPMWP_07Aug2026%20%28004%29.pdf",
+      "title": "Tender Questions and Answers for RFQ no E3244NTCSAMWPMWP_07Aug2026 (004).pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Tender Questions and Answers for RFQ no E3244NTCSAMWPMWP_07Aug2026 (004).pdf",
+      "dateModified": "2026-08-07T14:09:12Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-07T14:09:12Z"
+     }
+    ],
+    "tenderers": [
+     {
+      "id": "181511",
+      "name": "A T C"
+     },
+     {
+      "id": "181512",
+      "name": "LONDACORP TRADING"
+     }
+    ],
+    "description": "ACACIA SUBSTATION 33kV CABLE SYSTEM",
+    "tenderPeriod": {
+     "endDate": "2026-09-11T10:00:00Z",
+     "startDate": "2026-07-17T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 18",
+     "email": "buyer18@example.gov.za",
+     "telephoneNumber": "012 000 1017"
+    },
+    "briefingSession": {
+     "date": "2026-07-29T10:00:00Z",
+     "venue": "Acacia Substation just off Montague Road / Edgemead Drive in Edgemead, Cape Town",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "860",
+     "name": "Eskom National Transmission Company of South Africa"
+    },
+    "deliveryLocation": "Acacia Substation just off Montague Road / Edgemead Drive in Edgemead, Cape Town - Acacia Substation just off Montague Road / Edgemead Drive in Edgemead, Cape Town - Cape Town - 8001",
+    "procurementMethod": "open",
+    "specialConditions": "None",
+    "mainProcurementCategory": "works",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "works"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-165714-2026-08-14T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-14T00:00:00Z",
+   "ocid": "ocds-9t57fa-165714",
+   "buyer": {
+    "id": "72",
+    "name": "Community Schemes Ombud Service"
+   },
+   "tender": {
+    "id": "165714",
+    "title": "CSOS003-2026",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Professional",
+    "province": "National",
+    "documents": [
+     {
+      "id": "aee90ebb-9161-4564-9177-4bb3c71039de",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=aee90ebb-9161-4564-9177-4bb3c71039de.pdf&downloadedFileName=CSOS003-2026%20PANEL%20OF%20ATTORNEYS.pdf",
+      "title": "CSOS003-2026 PANEL OF ATTORNEYS.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "CSOS003-2026 PANEL OF ATTORNEYS.pdf",
+      "dateModified": "2026-08-14T17:41:38Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-14T17:41:38Z"
+     }
+    ],
+    "description": "APPOINTMENT OF A PANEL OF ATTORNEYS TO THE COMMUNITY SCHEMES OMBUD SERVICE FOR A PERIOD OF THREE (3) YEARS.",
+    "tenderPeriod": {
+     "endDate": "2026-09-10T12:00:00Z",
+     "startDate": "2026-08-14T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 19",
+     "email": "buyer19@example.gov.za",
+     "telephoneNumber": "012 000 1018"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "N/A",
+     "isSession": false,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "72",
+     "name": "Community Schemes Ombud Service"
+    },
+    "deliveryLocation": "1279 MIKE CRAWFORD ROAD, - Centurion - CENTURION CENTRAL  - 0157",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": "Legal Services  - The appointment of a panel of service providers for the provision of legal services for a period of 3 years."
+    },
+    "rationale": "The appointment of a panel of service providers for the provision of legal services for a period of 3 years."
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166117-2026-08-21T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-21T00:00:00Z",
+   "ocid": "ocds-9t57fa-166117",
+   "buyer": {
+    "id": "221",
+    "name": "Gauteng Department of Social Development"
+   },
+   "tender": {
+    "id": "166117",
+    "title": "GT/GDSD/013/2026",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Supplies: General",
+    "province": "Gauteng",
+    "documents": [
+     {
+      "id": "b50fc69b-521a-4a30-befc-061ba471baf7",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=b50fc69b-521a-4a30-befc-061ba471baf7.docx&downloadedFileName=SBD%206%202%20Local%20Content%20in%20terms%20of%20PPR%202017.docx",
+      "title": "SBD 6 2 Local Content in terms of PPR 2017.docx",
+      "format": "docx",
+      "language": "en",
+      "description": "SBD 6 2 Local Content in terms of PPR 2017.docx",
+      "dateModified": "2026-08-19T14:45:23Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-19T14:45:23Z"
+     }
+    ],
+    "tenderers": [
+     {
+      "id": "178728",
+      "name": "NOELIE CONSULTING"
+     },
+     {
+      "id": "178743",
+      "name": "KBTINO"
+     },
+     {
+      "id": "178763",
+      "name": "MOKGALAKA SERVICES AND PROJECTS"
+     },
+     {
+      "id": "178783",
+      "name": "MILABU"
+     },
+     {
+      "id": "178803",
+      "name": "A2F TRADING"
+     }
+    ],
+    "description": "Manufacturing, supply and delivery of school uniform to identified schools in Gauteng",
+    "tenderPeriod": {
+     "endDate": "2026-09-11T11:00:00Z",
+     "startDate": "2026-08-21T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 20",
+     "email": "buyer20@example.gov.za",
+     "telephoneNumber": "012 000 1019"
+    },
+    "briefingSession": {
+     "date": "2026-08-27T10:00:00Z",
+     "venue": "JOHANNESBURG CITY HALL (LEGISLATURE",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "221",
+     "name": "Gauteng Department of Social Development"
+    },
+    "deliveryLocation": "Gauteng Department of Social Development, 69 Commissioner Street - 69 Commissioner Street - Johannesburg - 2007",
+    "procurementMethod": "open",
+    "specialConditions": "69 COMMISSIONER STREET, THUSANONG BUILDING, AT ENTRANCE (ENQUIRE WITH THE SECURITY PERSONNEL)",
+    "mainProcurementCategory": "goods",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "goods"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166425-2026-08-21T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-21T00:00:00Z",
+   "ocid": "ocds-9t57fa-166425",
+   "buyer": {
+    "id": "470",
+    "name": "National Research Foundation"
+   },
+   "tender": {
+    "id": "166425",
+    "title": "iLABS/RFQ 2026/27/162",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Scientific research and development",
+    "province": "Gauteng",
+    "documents": [
+     {
+      "id": "419b2e29-416e-4967-a56d-03e2b6e3fe49",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=419b2e29-416e-4967-a56d-03e2b6e3fe49.pdf&downloadedFileName=RFQ%20for%20Compressors%20.pdf",
+      "title": "RFQ for Compressors .pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "RFQ for Compressors .pdf",
+      "dateModified": "2026-08-21T10:12:35Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-21T10:12:35Z"
+     }
+    ],
+    "description": "Appointment of a Service Provider to train staff and render general maintenance service and repairs to two Jaguar EAS10(2) Screw Air Compressors and a Jaguar Refrigerated Air Dry ED-20 at iThemba LABS Gauteng for a period of Three years.",
+    "tenderPeriod": {
+     "endDate": "2026-09-10T04:00:00Z",
+     "startDate": "2026-08-21T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 21",
+     "email": "buyer21@example.gov.za",
+     "telephoneNumber": "000-000-0000"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "92 Empire Road, Braamfontein , Johannesburg 2050",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "470",
+     "name": "National Research Foundation"
+    },
+    "deliveryLocation": " 92 Empire Road, Braamfontein , Johannesburg 2050 - Gauteng - Gauteng  - 2050",
+    "procurementMethod": "open",
+    "specialConditions": "Appointment of a Service Provider to train staff and render general maintenance service and repairs to two Jaguar EAS10(2) Screw Air Compressors and a Jaguar Refrigerated Air Dry ED-20 at iThemba LABS Gauteng for a period of Three years.",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Quotation",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166443-2026-08-22T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-22T00:00:00Z",
+   "ocid": "ocds-9t57fa-166443",
+   "buyer": {
+    "id": "635",
+    "name": "Stellenbosch Municipality"
+   },
+   "tender": {
+    "id": "166443",
+    "title": "BSM 03/27",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Building",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "33e6129f-f727-43ad-97c4-c85faf94a9c9",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=33e6129f-f727-43ad-97c4-c85faf94a9c9.pdf&downloadedFileName=Tender%20BSM%2003%2027%20Supply%20delivery%20transport%20and%20construction%20of%20ABT%20IBT%20houses%20in%20WC024%20ending%2030%20June%202029.pdf",
+      "title": "Tender BSM 03 27 Supply delivery transport and construction of ABT IBT houses in WC024 ending 30 June 2029.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Tender BSM 03 27 Supply delivery transport and construction of ABT IBT houses in WC024 ending 30 June 2029.pdf",
+      "dateModified": "2026-08-21T10:48:50Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-21T10:48:50Z"
+     }
+    ],
+    "description": "APPOINTMENT OF A SUITABLE SERVICE PROVIDER TO SUPPLY, DELIVER, TRANSPORT AND CONSTRUCTION OF ABT/ IBT (ALTERNATIVE BUILDING TECHNOLOGY/ INNOVATIVE BUILDING TECHNOLOGY) HOUSES IN WC024 (JURISDICTION AREA OF STELLENBOSCH) FOR EMERGENCY HOUSING FOR A PERIOD OF 3 YEARS (ENDING 30 JUNE 2029).",
+    "tenderPeriod": {
+     "endDate": "2026-09-21T12:00:00Z",
+     "startDate": "2026-08-22T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 22",
+     "email": "buyer22@example.gov.za",
+     "telephoneNumber": "012 000 1021"
+    },
+    "briefingSession": {
+     "date": "2026-09-03T10:00:00Z",
+     "venue": "via Virtual Meeting ",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "635",
+     "name": "Stellenbosch Municipality"
+    },
+    "deliveryLocation": "Plein Street - Stellenbosch - Stellenbosch - 7690",
+    "procurementMethod": "open",
+    "specialConditions": "If application, will be stipulated within the tender document.",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166446-2026-08-22T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-22T00:00:00Z",
+   "ocid": "ocds-9t57fa-166446",
+   "buyer": {
+    "id": "635",
+    "name": "Stellenbosch Municipality"
+   },
+   "tender": {
+    "id": "166446",
+    "title": "BSM 12/27",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Professional",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "f3d8ac3c-8b67-4521-9623-d89a0696a3d0",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=f3d8ac3c-8b67-4521-9623-d89a0696a3d0.pdf&downloadedFileName=Tender%20BSM%2012%2027%20Supply%20and%20Delivery%20Explosive%20Detection%20Canines%20and%20Handler%20training%20in%20WC024.pdf",
+      "title": "Tender BSM 12 27 Supply and Delivery Explosive Detection Canines and Handler training in WC024.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Tender BSM 12 27 Supply and Delivery Explosive Detection Canines and Handler training in WC024.pdf",
+      "dateModified": "2026-08-21T10:53:23Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-21T10:53:23Z"
+     }
+    ],
+    "tenderers": [
+     {
+      "id": "178004",
+      "name": "GENESIS K9 GROUP"
+     }
+    ],
+    "description": "SUPPLY AND DELIVERY OF TRAINED EXPLOSIVES (INCLUDING FIREARMS) DETECTION CANINES, INCLUDING HANDLER TRAINING FOR FOUR (4) HANDLERS, FOR THE STELLENBOSCH MUNICIPALITY LAW ENFORCEMENT DEPARTMENT.",
+    "tenderPeriod": {
+     "endDate": "2026-09-14T12:00:00Z",
+     "startDate": "2026-08-22T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 23",
+     "email": "buyer23@example.gov.za",
+     "telephoneNumber": "012 000 1022"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "N/A",
+     "isSession": false,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "635",
+     "name": "Stellenbosch Municipality"
+    },
+    "deliveryLocation": "Plein Street - Stellenbosch - Stellenbosch - 7690",
+    "procurementMethod": "open",
+    "specialConditions": "If any, will be stipulated within the tender document.",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166451-2026-08-22T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-22T00:00:00Z",
+   "ocid": "ocds-9t57fa-166451",
+   "buyer": {
+    "id": "635",
+    "name": "Stellenbosch Municipality"
+   },
+   "tender": {
+    "id": "166451",
+    "title": "BSM 08/27",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Electricity, gas, steam and air conditioning",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "3db75575-9998-4c92-b62f-3ced3853d9c0",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=3db75575-9998-4c92-b62f-3ced3853d9c0.pdf&downloadedFileName=Tender%20BSM%2008%2027%20Supply%20delivery%20installation%20assessement%20%26%20maintenance%20of%20air%20conditioners%20ending%2030%20June%202029.pdf",
+      "title": "Tender BSM 08 27 Supply delivery installation assessement & maintenance of air conditioners ending 30 June 2029.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Tender BSM 08 27 Supply delivery installation assessement & maintenance of air conditioners ending 30 June 2029.pdf",
+      "dateModified": "2026-08-21T11:00:38Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-21T11:00:38Z"
+     }
+    ],
+    "description": "SUPPLY, DELIVERY, INSTALLATION, ASSESSMENT AND MAINTENANCE OF AIR CONDITIONERS FOR THE PERIOD ENDING 30 JUNE 2029.",
+    "tenderPeriod": {
+     "endDate": "2026-09-21T12:00:00Z",
+     "startDate": "2026-08-22T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 24",
+     "email": "buyer24@example.gov.za",
+     "telephoneNumber": "012 000 1023"
+    },
+    "briefingSession": {
+     "date": "2026-09-02T14:30:00Z",
+     "venue": "via the Microsoft Teams App",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "635",
+     "name": "Stellenbosch Municipality"
+    },
+    "deliveryLocation": "Plein Street - Stellenbosch - Stellenbosch - 7690",
+    "procurementMethod": "open",
+    "specialConditions": "If any, will be stipulated within the tender document.",
+    "mainProcurementCategory": "works",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "works"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166471-2026-08-21T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-21T00:00:00Z",
+   "ocid": "ocds-9t57fa-166471",
+   "buyer": {
+    "id": "44",
+    "name": "Cape Agulhas Municipality"
+   },
+   "tender": {
+    "id": "166471",
+    "title": "Q15/2026/27",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Construction of buildings",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "074ea06f-3ed3-47db-9771-8c0cd07523a7",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=074ea06f-3ed3-47db-9771-8c0cd07523a7.pdf&downloadedFileName=Q15-2026-27%20REPAIR%20OF%20ROOF%20AND%20PAVING%20AT%20BREDASDORP%20MUNICIPAL%20STORES%20-%20TENDER%20DOCUMENT.pdf",
+      "title": "Q15-2026-27 REPAIR OF ROOF AND PAVING AT BREDASDORP MUNICIPAL STORES - TENDER DOCUMENT.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Q15-2026-27 REPAIR OF ROOF AND PAVING AT BREDASDORP MUNICIPAL STORES - TENDER DOCUMENT.pdf",
+      "dateModified": "2026-08-21T11:52:00Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-21T11:52:00Z"
+     }
+    ],
+    "tenderers": [
+     {
+      "id": "182779",
+      "name": "COHOOTZ TRADING"
+     }
+    ],
+    "description": "REPAIR OF ROOF AND PAVING AT BREDASDORP MUNICIPAL STORES",
+    "tenderPeriod": {
+     "endDate": "2026-09-09T12:00:00Z",
+     "startDate": "2026-08-21T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 25",
+     "email": "buyer25@example.gov.za",
+     "telephoneNumber": "012 000 1024"
+    },
+    "briefingSession": {
+     "date": "2026-08-31T11:00:00Z",
+     "venue": "Cape Agulhas Municipal Stores, 6 Fabrieks Rd, Bredasdorp",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "44",
+     "name": "Cape Agulhas Municipality"
+    },
+    "deliveryLocation": "1 Dirkie Uys Street - Bredasdorp - Bredasdorp - 7280",
+    "procurementMethod": "open",
+    "specialConditions": "It is estimated that contractors should have a CIDB grading of 1 GB  or higher",
+    "mainProcurementCategory": "works",
+    "procurementMethodDetails": "Request for Quotation",
+    "additionalProcurementCategories": [
+     "works"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166473-2026-08-21T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-21T00:00:00Z",
+   "ocid": "ocds-9t57fa-166473",
+   "buyer": {
+    "id": "44",
+    "name": "Cape Agulhas Municipality"
+   },
+   "tender": {
+    "id": "166473",
+    "title": "Q16/2026/27",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: General",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "8cc8cac0-5d62-4770-adbc-71b6671b0a14",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=8cc8cac0-5d62-4770-adbc-71b6671b0a14.pdf&downloadedFileName=Q16-2026-27%20CLEANING%20OF%20ELEVATED%20WINDOWS%20%28FIRST%20FLOOR%29%20AND%20GLASS%20ENTRANCES%2C%20INCLUDING%20DEEP%20CLEANING%20OF%20PUBLIC%20ABLUTION%20FACILITIES%20-%20TENDER%20DOCUMENT.pdf",
+      "title": "Q16-2026-27 CLEANING OF ELEVATED WINDOWS (FIRST FLOOR) AND GLASS ENTRANCES, INCLUDING DEEP CLEANING OF PUBLIC ABLUTION FACILITIES - TENDER DOCUMENT.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Q16-2026-27 CLEANING OF ELEVATED WINDOWS (FIRST FLOOR) AND GLASS ENTRANCES, INCLUDING DEEP CLEANING OF PUBLIC ABLUTION FACILITIES - TENDER DOCUMENT.pdf",
+      "dateModified": "2026-08-21T11:53:27Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-21T11:53:27Z"
+     }
+    ],
+    "tenderers": [
+     {
+      "id": "182784",
+      "name": "BIDVEST SERVICES"
+     }
+    ],
+    "description": "CLEANING OF ELEVATED WINDOWS (FIRST FLOOR) AND GLASS ENTRANCES, INCLUDING DEEP CLEANING OF PUBLIC ABLUTION FACILITIES FOR CAPE AGULHAS MUNICIPALITY FACILITIES",
+    "tenderPeriod": {
+     "endDate": "2026-09-09T12:00:00Z",
+     "startDate": "2026-08-21T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 26",
+     "email": "buyer26@example.gov.za",
+     "telephoneNumber": "000-000-0000"
+    },
+    "briefingSession": {
+     "date": "2026-08-27T11:00:00Z",
+     "venue": "Cape Agulhas Municipality’s  Main Building 1 Dirkie Uys Street, Bredasdorp",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "44",
+     "name": "Cape Agulhas Municipality"
+    },
+    "deliveryLocation": "1 Dirkie Uys Street - Bredasdorp - Bredasdorp - 7280",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Quotation",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166529-2026-08-21T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-21T00:00:00Z",
+   "ocid": "ocds-9t57fa-166529",
+   "buyer": {
+    "id": "9",
+    "name": "Air Traffic and Navigation Services Company Limited"
+   },
+   "tender": {
+    "id": "166529",
+    "title": "ATNS/RFQ04/06/2026/27/ATA Electrical Contract for ",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Electrical",
+    "province": "National",
+    "documents": [
+     {
+      "id": "b1ce996b-462f-4eff-a6cf-929d58a9b411",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=b1ce996b-462f-4eff-a6cf-929d58a9b411.pdf&downloadedFileName=ATA%20-%20RFQ%20for%20Electrical%20Building%20Maintenance.pdf",
+      "title": "ATA - RFQ for Electrical Building Maintenance.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "ATA - RFQ for Electrical Building Maintenance.pdf",
+      "dateModified": "2026-08-21T14:35:54Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-21T14:35:54Z"
+     }
+    ],
+    "description": "Appointment of a Service Provider to Render Commercial Electrical Maintenance at the Aviation Training Academy for a Period of 12 Months on an as and when required basis ",
+    "tenderPeriod": {
+     "endDate": "2026-09-10T11:00:00Z",
+     "startDate": "2026-08-21T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 27",
+     "email": "buyer27@example.gov.za",
+     "telephoneNumber": "012 000 1026"
+    },
+    "briefingSession": {
+     "date": "2026-08-27T11:00:00Z",
+     "venue": "Meeting ID: 377 588 170 190 679 Passcode: wX2od3Nj",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "9",
+     "name": "Air Traffic and Navigation Services Company Limited"
+    },
+    "deliveryLocation": "Bonaero Drive - Bonaero Park - Kempton Park - 1619",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Quotation",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166541-2026-08-21T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-21T00:00:00Z",
+   "ocid": "ocds-9t57fa-166541",
+   "buyer": {
+    "id": "44",
+    "name": "Cape Agulhas Municipality"
+   },
+   "tender": {
+    "id": "166541",
+    "title": "Q17/2026/27",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Construction",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "d49e4cbc-2b5c-4e39-9f69-54376224cb48",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=d49e4cbc-2b5c-4e39-9f69-54376224cb48.pdf&downloadedFileName=Q17-2026-27%20SUPPLY%2C%20DELIVERY%20AND%20INSTALLATION%20OF%20HIGH-SECURITY%20CLEAR%20VIEW%20FENCING%20AT%20THE%20NAPIER%20%28PLEIN%20STREET%29%20CEMETERY%20-%20TENDER%20DOCUMENT.pdf",
+      "title": "Q17-2026-27 SUPPLY, DELIVERY AND INSTALLATION OF HIGH-SECURITY CLEAR VIEW FENCING AT THE NAPIER (PLEIN STREET) CEMETERY - TENDER DOCUMENT.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Q17-2026-27 SUPPLY, DELIVERY AND INSTALLATION OF HIGH-SECURITY CLEAR VIEW FENCING AT THE NAPIER (PLEIN STREET) CEMETERY - TENDER DOCUMENT.pdf",
+      "dateModified": "2026-08-24T08:25:04Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-24T08:25:04Z"
+     },
+     {
+      "id": "69653adf-d4b4-4909-b4ea-59c2a116009d",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=69653adf-d4b4-4909-b4ea-59c2a116009d.pdf&downloadedFileName=Q17-2026-27%20SUPPLY%2C%20DELIVERY%20AND%20INSTALLATION%20OF%20HIGH-SECURITY%20CLEARVU-TYPE%20FENCING%20AT%20THE%20NAPIER%20%28PLEIN%20STREET%29%20CEMETERY%20-%20ADVERT.pdf",
+      "title": "Q17-2026-27 SUPPLY, DELIVERY AND INSTALLATION OF HIGH-SECURITY CLEARVU-TYPE FENCING AT THE NAPIER (PLEIN STREET) CEMETERY - ADVERT.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Q17-2026-27 SUPPLY, DELIVERY AND INSTALLATION OF HIGH-SECURITY CLEARVU-TYPE FENCING AT THE NAPIER (PLEIN STREET) CEMETERY - ADVERT.pdf",
+      "dateModified": "2026-08-21T15:03:21Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-21T15:03:21Z"
+     }
+    ],
+    "tenderers": [
+     {
+      "id": "182785",
+      "name": "AVHUSAHO TRADING AND PROJECTS"
+     },
+     {
+      "id": "182786",
+      "name": "TUKHA TRADING"
+     }
+    ],
+    "description": "SUPPLY, DELIVERY AND INSTALLATION OF HIGH-SECURITY CLEARVU-TYPE FENCING AT THE NAPIER (PLEIN STREET) CEMETERY ",
+    "tenderPeriod": {
+     "endDate": "2026-09-10T12:00:00Z",
+     "startDate": "2026-08-21T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 28",
+     "email": "buyer28@example.gov.za",
+     "telephoneNumber": "012 000 1027"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "N/A",
+     "isSession": false,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "44",
+     "name": "Cape Agulhas Municipality"
+    },
+    "deliveryLocation": "1 Dirkie Uys Street - Bredasdorp - Bredasdorp - 7280",
+    "procurementMethod": "open",
+    "specialConditions": "It is estimated that contractors should have a CIDB grading of 1 SQ or higher",
+    "mainProcurementCategory": "works",
+    "procurementMethodDetails": "Request for Quotation",
+    "additionalProcurementCategories": [
+     "works"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166588-2026-08-21T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-21T00:00:00Z",
+   "ocid": "ocds-9t57fa-166588",
+   "buyer": {
+    "id": "167",
+    "name": "ESKOM"
+   },
+   "tender": {
+    "id": "166588",
+    "title": "E1926TGSERI R",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Other service activities",
+    "province": "National",
+    "documents": [
+     {
+      "id": "2618fda0-f5d9-4913-9166-0f04fb337259",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=2618fda0-f5d9-4913-9166-0f04fb337259.pdf&downloadedFileName=Technical%20Evaluation%20for%20Gen%20Monitoring.pdf",
+      "title": "Technical Evaluation for Gen Monitoring.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Technical Evaluation for Gen Monitoring.pdf",
+      "dateModified": "2026-08-21T19:35:36Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-21T19:35:36Z"
+     }
+    ],
+    "description": "The Supply and Delivery of the Generator Stator Core Monitoring",
+    "tenderPeriod": {
+     "endDate": "2026-09-10T10:00:00Z",
+     "startDate": "2026-08-21T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 29",
+     "email": "buyer29@example.gov.za",
+     "telephoneNumber": "012 000 1028"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "Ms Teams",
+     "isSession": true,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "167",
+     "name": "ESKOM"
+    },
+    "deliveryLocation": "Roshland - Rosherville - Johannesburg - 2001",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-166598-2026-08-23T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-23T00:00:00Z",
+   "ocid": "ocds-9t57fa-166598",
+   "buyer": {
+    "id": "164",
+    "name": "Enoch Mgijima Local Municipality"
+   },
+   "tender": {
+    "id": "166598",
+    "title": "SCM05/08/2026",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Programming and broadcasting activities",
+    "province": "Eastern Cape",
+    "documents": [
+     {
+      "id": "7e55682f-01b9-4acf-9deb-d5c087c62533",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=7e55682f-01b9-4acf-9deb-d5c087c62533.pdf&downloadedFileName=Advert-%20Disaster%20Recovery.pdf",
+      "title": "Advert- Disaster Recovery.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Advert- Disaster Recovery.pdf",
+      "dateModified": "2026-08-22T01:54:38Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-22T01:54:38Z"
+     }
+    ],
+    "description": "SUPPLY, INSTALL, HOSTING AND CONFIGURE VEEAM BACKUP & REPLICATION SOLUTION FOR TWO (2) PROTECTED WORKLOADS (SERVERS), INCLUDING BACKUP, REPLICATION AND DISASTER RECOVERY SOLUTION FOR ENOCH MGIJIMA LOCAL MUNICIPALITY FOR PERIOD OF THREE YEARS (36 MONTHS)",
+    "tenderPeriod": {
+     "endDate": "2026-09-09T12:00:00Z",
+     "startDate": "2026-08-23T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 30",
+     "email": "buyer30@example.gov.za",
+     "telephoneNumber": "012 000 1029"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "N/A",
+     "isSession": false,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "164",
+     "name": "Enoch Mgijima Local Municipality"
+    },
+    "deliveryLocation": "25-27 OWEN STREER - KOMANI - QUEENSTOWN - 5320",
+    "procurementMethod": "open",
+    "specialConditions": "TENDERER MUST SUPPLY, INSTALL, HOSTING AND CONFIGURE VEEAM BACKUP & REPLICATION SOLUTION FOR TWO (2) PROTECTED WORKLOADS (SERVERS), INCLUDING BACKUP, REPLICATION AND DISASTER RECOVERY SOLUTION FOR ENOCH MGIJIMA LOCAL MUNICIPALITY FOR PERIOD OF THREE YEARS (36 MONTHS)",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Quotation",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-165578-2026-08-14T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-14T00:00:00Z",
+   "ocid": "ocds-9t57fa-165578",
+   "buyer": {
+    "id": "213",
+    "name": "Gauteng - Infrastructure Development"
+   },
+   "tender": {
+    "id": "165578",
+    "title": "DID03/08/2026",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: General",
+    "province": "Gauteng",
+    "documents": [
+     {
+      "id": "4b77334e-4c8d-4d93-9ea0-419c5f6d21f1",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=4b77334e-4c8d-4d93-9ea0-419c5f6d21f1.pdf&downloadedFileName=Security%20Tender%20Document%20-DID03-08-2026.pdf",
+      "title": "Security Tender Document -DID03-08-2026.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Security Tender Document -DID03-08-2026.pdf",
+      "dateModified": "2026-08-14T09:17:02Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-14T09:17:02Z"
+     },
+     {
+      "id": "ca4a875c-c397-4e8f-ab23-71ce63b9b6ed",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=ca4a875c-c397-4e8f-ab23-71ce63b9b6ed.pdf&downloadedFileName=CONSOLIDATED%20CLARIFICATION%20RESPONSE%20NO%20-%2001%20-%20DID03-08-2026%20.pdf",
+      "title": "CONSOLIDATED CLARIFICATION RESPONSE NO - 01 - DID03-08-2026 .pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "CONSOLIDATED CLARIFICATION RESPONSE NO - 01 - DID03-08-2026 .pdf",
+      "dateModified": "2026-08-20T12:39:35Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-20T12:39:35Z"
+     }
+    ],
+    "tenderers": [
+     {
+      "id": "178146",
+      "name": "TALIFHANI HOLDINGS"
+     },
+     {
+      "id": "178163",
+      "name": "ANOTHA GROUP"
+     },
+     {
+      "id": "178203",
+      "name": "MPHEPHU SECURITY SERVICES"
+     },
+     {
+      "id": "178222",
+      "name": "MAZAXA CONSTRUCTION AND PROJECTS"
+     },
+     {
+      "id": "178239",
+      "name": "LUMKILE INVESTMENT HOLDINGS"
+     }
+    ],
+    "description": "APPOINTMENT OF SERVICE PROVIDERS FOR THE PROVISION SECURITY (GUARDING) SERVICES AT VARIOUS SITES OF THE GAUTENG DEPARTMENT OF INFRASTRUCTURE DEVELOPMENT AND PROPERTY MANAGEMENT FOR A PERIOD OF THIRTY-SIX (36) MONTHS",
+    "tenderPeriod": {
+     "endDate": "2026-09-11T11:00:00Z",
+     "startDate": "2026-08-14T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 31",
+     "email": "buyer31@example.gov.za",
+     "telephoneNumber": "000-000-0000"
+    },
+    "briefingSession": {
+     "date": "2026-08-24T10:00:00Z",
+     "venue": "Microsoft Teams Meeting (Virtual Meeting)",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "213",
+     "name": "Gauteng - Infrastructure Development"
+    },
+    "deliveryLocation": "Corner House Building, Corner Commissioner and Pixley Ka Seme (Sauer) Street - Marshalltown - Johannesburg - 2107",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-165618-2026-08-14T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-14T00:00:00Z",
+   "ocid": "ocds-9t57fa-165618",
+   "buyer": {
+    "id": "99",
+    "name": "Development Bank of Southern Africa"
+   },
+   "tender": {
+    "id": "165618",
+    "title": "RFP072/2026",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Professional",
+    "province": "Gauteng",
+    "documents": [
+     {
+      "id": "59d5b212-e3a1-4eb6-bbf3-180267dd7ebc",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=59d5b212-e3a1-4eb6-bbf3-180267dd7ebc.pdf&downloadedFileName=ANNEXURE%20A-%20BIDS%20ENQUIRIES%20AND%20RESPONSES%20-%20%20RFP072.2026%2C%20RFP130.2026%2C%20RFP131.2026.pdf",
+      "title": "ANNEXURE A- BIDS ENQUIRIES AND RESPONSES -  RFP072.2026, RFP130.2026, RFP131.2026.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "ANNEXURE A- BIDS ENQUIRIES AND RESPONSES -  RFP072.2026, RFP130.2026, RFP131.2026.pdf",
+      "dateModified": "2026-09-02T23:48:12Z",
+      "documentType": "basic",
+      "datePublished": "2026-09-02T23:48:12Z"
+     }
+    ],
+    "description": " APPOINTMENT OF A PROFESSIONAL SERVICE PROVIDER FOR THE PROVISION OF PROFESSIONAL SERVICES TO PLAN, DESIGN, MONITOR AND COMPLETE [AS PER FIDPM STAGES 2 – 7] MYOLWA PS IN THE EASTERN CAPE.",
+    "tenderPeriod": {
+     "endDate": "2026-09-09T23:30:00Z",
+     "startDate": "2026-08-14T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 32",
+     "email": "buyer32@example.gov.za",
+     "telephoneNumber": "012 000 1031"
+    },
+    "briefingSession": {
+     "date": "2026-08-19T11:00:00Z",
+     "venue": "Microsoft Teams - Refer to DBSA Website for the link to register be able to join",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "99",
+     "name": "Development Bank of Southern Africa"
+    },
+    "deliveryLocation": "1258 Lever Road - Headway Hill - Midrand - 1685",
+    "procurementMethod": "open",
+    "specialConditions": "Tender documents can be downloaded on the DBSA website from 14 August 2026: https://www.dbsa.org/procurement. The closing time for receipt of tenders is 23h55 on Wednesday, 9 September 2026. ",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-165619-2026-08-14T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-14T00:00:00Z",
+   "ocid": "ocds-9t57fa-165619",
+   "buyer": {
+    "id": "99",
+    "name": "Development Bank of Southern Africa"
+   },
+   "tender": {
+    "id": "165619",
+    "title": "RFP130/2026",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Professional",
+    "province": "Gauteng",
+    "documents": [
+     {
+      "id": "758e6f91-0537-4982-a7cd-290aac57fee9",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=758e6f91-0537-4982-a7cd-290aac57fee9.pdf&downloadedFileName=Addendum_01.pdf",
+      "title": "Addendum_01.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Addendum_01.pdf",
+      "dateModified": "2026-09-02T23:49:25Z",
+      "documentType": "basic",
+      "datePublished": "2026-09-02T23:49:25Z"
+     }
+    ],
+    "description": "APPOINTMENT OF A PROFESSIONAL SERVICE PROVIDER FOR THE PROVISION OF PROFESSIONAL SERVICES TO PLAN, DESIGN, MONITOR AND COMPLETE [AS PER FIDPM STAGES 2 – 7] NOBANTU PS IN THE EASTERN CAPE",
+    "tenderPeriod": {
+     "endDate": "2026-09-09T23:30:00Z",
+     "startDate": "2026-08-14T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 33",
+     "email": "buyer33@example.gov.za",
+     "telephoneNumber": "012 000 1032"
+    },
+    "briefingSession": {
+     "date": "2026-08-19T12:00:00Z",
+     "venue": "Microsoft Teams - Refer to DBSA Website for the link to register be able to join",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "99",
+     "name": "Development Bank of Southern Africa"
+    },
+    "deliveryLocation": "1258 Lever Road - Headway Hill - Midrand - 1685",
+    "procurementMethod": "open",
+    "specialConditions": "Tender documents can be downloaded on the DBSA website from 14 August 2026: https://www.dbsa.org/procurement. The closing Time for receipt of tenders is 23h55 on Wednesday, 09 September 2026",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-165623-2026-08-14T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-08-14T00:00:00Z",
+   "ocid": "ocds-9t57fa-165623",
+   "buyer": {
+    "id": "99",
+    "name": "Development Bank of Southern Africa"
+   },
+   "tender": {
+    "id": "165623",
+    "title": "RFP131/2026",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "active",
+    "category": "Services: Professional",
+    "province": "Gauteng",
+    "documents": [
+     {
+      "id": "0b075aaf-44e0-4d8a-849c-627a49018fca",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=0b075aaf-44e0-4d8a-849c-627a49018fca.zip&downloadedFileName=RFP131-2026%20-%20Manzana%20-%20SHEQ%20Annexures.zip",
+      "title": "RFP131-2026 - Manzana - SHEQ Annexures.zip",
+      "format": "zip",
+      "language": "en",
+      "description": "RFP131-2026 - Manzana - SHEQ Annexures.zip",
+      "dateModified": "2026-08-14T11:50:30Z",
+      "documentType": "basic",
+      "datePublished": "2026-08-14T11:50:30Z"
+     }
+    ],
+    "description": "APPOINTMENT OF A PROFESSIONAL SERVICE PROVIDER FOR THE PROVISION OF PROFESSIONAL SERVICES TO PLAN, DESIGN, MONITOR AND COMPLETE [AS PER FIDPM STAGES 2 – 7] MANZANA PS IN THE EASTERN CAPE",
+    "tenderPeriod": {
+     "endDate": "2026-09-09T23:30:00Z",
+     "startDate": "2026-08-14T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 34",
+     "email": "buyer34@example.gov.za",
+     "telephoneNumber": "012 000 1033"
+    },
+    "briefingSession": {
+     "date": "2026-08-19T13:00:00Z",
+     "venue": "Microsoft Teams - Refer to DBSA Website for the link to register be able to join",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "99",
+     "name": "Development Bank of Southern Africa"
+    },
+    "deliveryLocation": "1258 Lever Road - Headway Hill - Midrand - 1685",
+    "procurementMethod": "open",
+    "specialConditions": "Tender documents can be downloaded on the DBSA website from 14 August 2026: https://www.dbsa.org/procurement. The closing Time for receipt of tenders is 23h55 on Wednesday, 09 September 2026",
+    "mainProcurementCategory": "",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "consultingServices"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-145781-2026-01-31T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-01-31T00:00:00Z",
+   "ocid": "ocds-9t57fa-145781",
+   "buyer": {
+    "id": "635",
+    "name": "Stellenbosch Municipality"
+   },
+   "tender": {
+    "id": "145781",
+    "title": "BSM 47/26",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "cancelled",
+    "category": "Supplies: General",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "81f1ea19-156f-4b80-be69-144ab3b18da8",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=81f1ea19-156f-4b80-be69-144ab3b18da8.pdf&downloadedFileName=Tender%20BSM%2047%2026%20Supply%20delivery%20offloading%20of%20Refuse%20Bags%20until%2030%20June%202029%20with%20adverts.pdf",
+      "title": "Tender BSM 47 26 Supply delivery offloading of Refuse Bags until 30 June 2029 with adverts.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Tender BSM 47 26 Supply delivery offloading of Refuse Bags until 30 June 2029 with adverts.pdf",
+      "dateModified": "2026-01-30T11:12:31Z",
+      "documentType": "basic",
+      "datePublished": "2026-01-30T11:12:31Z"
+     }
+    ],
+    "tenderers": [
+     {
+      "id": "93125",
+      "name": "BIDELA HORIZONS"
+     },
+     {
+      "id": "93133",
+      "name": "MABESIS ENTERPRISES"
+     }
+    ],
+    "description": "TENDER FOR B/SM 47/26: THE SUPPLY, DELIVERY AND OFFLOADING OF REFUSE BAGS FOR THE PERIOD ENDING 30 JUNE 2029",
+    "tenderPeriod": {
+     "endDate": "2026-03-02T12:00:00Z",
+     "startDate": "2026-01-31T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 35",
+     "email": "buyer35@example.gov.za",
+     "telephoneNumber": "012 000 1034"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "N/A",
+     "isSession": false,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "635",
+     "name": "Stellenbosch Municipality"
+    },
+    "deliveryLocation": "Plein Street - Stellenbosch - Stellenbosch - 7690",
+    "procurementMethod": "open",
+    "specialConditions": "Will be stipulated within the tender document.",
+    "mainProcurementCategory": "goods",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "goods"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-145863-2026-02-01T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-02-01T00:00:00Z",
+   "ocid": "ocds-9t57fa-145863",
+   "buyer": {
+    "id": "748",
+    "name": "Purchasing Consortium Southern Africa (PURCOSA)"
+   },
+   "tender": {
+    "id": "145863",
+    "title": "PU4319/055",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "cancelled",
+    "category": "Information and communication",
+    "province": "Free State",
+    "documents": [
+     {
+      "id": "1aa2511d-2688-4b35-8343-ffa71792e546",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=1aa2511d-2688-4b35-8343-ffa71792e546.pdf&downloadedFileName=Advert%20-%20Goldfields%20%20City%20Press.pdf",
+      "title": "Advert - Goldfields  City Press.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Advert - Goldfields  City Press.pdf",
+      "dateModified": "2026-01-30T15:09:51Z",
+      "documentType": "basic",
+      "datePublished": "2026-01-30T15:09:51Z"
+     }
+    ],
+    "description": "The supply, delivery and maintenance of telephones",
+    "tenderPeriod": {
+     "endDate": "2026-02-23T11:00:00Z",
+     "startDate": "2026-02-01T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 36",
+     "email": "buyer36@example.gov.za",
+     "telephoneNumber": "000-000-0000"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "https://teams.microsoft.com/meet/34527143686352?p=yYFVUhiUFlEnta504M",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "748",
+     "name": "Purchasing Consortium Southern Africa (PURCOSA)"
+    },
+    "deliveryLocation": "Goldfields TVET College -  - Welkom - 9460",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-145931-2026-01-31T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-01-31T00:00:00Z",
+   "ocid": "ocds-9t57fa-145931",
+   "buyer": {
+    "id": "809",
+    "name": "North West - Department of Agriculture and Rural Development"
+   },
+   "tender": {
+    "id": "145931",
+    "title": "13 DARD 12/2025",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "cancelled",
+    "category": "Construction",
+    "province": "North West",
+    "documents": [
+     {
+      "id": "ffa1b93d-88ac-45fb-9b56-1b9498306241",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=ffa1b93d-88ac-45fb-9b56-1b9498306241.pdf&downloadedFileName=CONTRUCTION%20OF%20A%20PACKHOUSE-FARMERS%20HOPE%20VEGETABLE%20PROJECT%20IN%20BOJANALA.pdf",
+      "title": "CONTRUCTION OF A PACKHOUSE-FARMERS HOPE VEGETABLE PROJECT IN BOJANALA.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "CONTRUCTION OF A PACKHOUSE-FARMERS HOPE VEGETABLE PROJECT IN BOJANALA.pdf",
+      "dateModified": "2026-01-31T13:30:20Z",
+      "documentType": "basic",
+      "datePublished": "2026-01-31T13:30:20Z"
+     }
+    ],
+    "description": "CONSTRUCTION OF A PACKHOUSE AND SUPPLY,DELIVER,INSTALLATION OF  VEGETABLE HANDLING  EQUIPMENT FOR FARMERS HOPE VEGETABLE PROJECT IN MORETELE",
+    "tenderPeriod": {
+     "endDate": "2026-02-24T11:00:00Z",
+     "startDate": "2026-01-31T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 37",
+     "email": "buyer37@example.gov.za",
+     "telephoneNumber": "012 000 1036"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "FARMERS HOPE VEGETABLE PROJECT,PLOT 1 KGOMOKGOMO IN MORETELE",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "809",
+     "name": "North West - Department of Agriculture and Rural Development"
+    },
+    "deliveryLocation": "CORNER ONKGOPOTSE TIRO ROAD AND MOSHOESHOE DRIVE(NMM DISTRICT TRAINING CENTRE BUILDING) - MMABATHO - MAFIKENG - 2735",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "works",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "works"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-145819-2026-01-31T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-01-31T00:00:00Z",
+   "ocid": "ocds-9t57fa-145819",
+   "buyer": {
+    "id": "35",
+    "name": "Breede Valley Municipality"
+   },
+   "tender": {
+    "id": "145819",
+    "title": "BV1150/2025",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "complete",
+    "category": "Other service activities",
+    "province": "Western Cape",
+    "documents": [
+     {
+      "id": "42b787da-3c83-4268-b40e-a7529efc95d8",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=42b787da-3c83-4268-b40e-a7529efc95d8.pdf&downloadedFileName=Bid%20Notice%20BV1150_2025.pdf",
+      "title": "Bid Notice BV1150_2025.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Bid Notice BV1150_2025.pdf",
+      "dateModified": "2026-01-30T13:34:49Z",
+      "documentType": "basic",
+      "datePublished": "2026-01-30T13:34:49Z"
+     }
+    ],
+    "description": "RENDER TOURISM FUNCTIONS AND IMPLEMENT DESTINATION MARKETING FOR A PERIOD ENDING 30 JUNE 2028",
+    "tenderPeriod": {
+     "endDate": "2026-03-06T11:00:00Z",
+     "startDate": "2026-01-31T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 38",
+     "email": "buyer38@example.gov.za",
+     "telephoneNumber": "012 000 1037"
+    },
+    "briefingSession": {
+     "date": "2026-02-11T11:00:00Z",
+     "venue": "SCM Boardroom, 51B Baring Street, Worcester",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "35",
+     "name": "Breede Valley Municipality"
+    },
+    "deliveryLocation": "51B Baring Street - Worcester - Worcester - 6850",
+    "procurementMethod": "open",
+    "specialConditions": "None.",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Bid(Open-Tender)",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-145868-2026-02-01T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-02-01T00:00:00Z",
+   "ocid": "ocds-9t57fa-145868",
+   "buyer": {
+    "id": "748",
+    "name": "Purchasing Consortium Southern Africa (PURCOSA)"
+   },
+   "tender": {
+    "id": "145868",
+    "title": "PU4319/005",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "complete",
+    "category": "Information and communication",
+    "province": "Free State",
+    "documents": [
+     {
+      "id": "21713a00-5a62-4a44-a7b4-0d3369e7873b",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=21713a00-5a62-4a44-a7b4-0d3369e7873b.pdf&downloadedFileName=Advert%20-%20Goldfields%20%20City%20Press%20Upload.pdf",
+      "title": "Advert - Goldfields  City Press Upload.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Advert - Goldfields  City Press Upload.pdf",
+      "dateModified": "2026-01-30T15:15:07Z",
+      "documentType": "basic",
+      "datePublished": "2026-01-30T15:15:07Z"
+     }
+    ],
+    "description": "The supply, delivery and maintenance of telephones for a Period of 3 years",
+    "tenderPeriod": {
+     "endDate": "2026-02-23T11:00:00Z",
+     "startDate": "2026-02-01T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 39",
+     "email": "buyer39@example.gov.za",
+     "telephoneNumber": "012 000 1038"
+    },
+    "briefingSession": {
+     "date": "2026-02-09T10:00:00Z",
+     "venue": "https://teams.microsoft.com/meet/34527143686352?p=yYFVUhiUFlEnta504M",
+     "isSession": true,
+     "compulsory": true
+    },
+    "procuringEntity": {
+     "id": "748",
+     "name": "Purchasing Consortium Southern Africa (PURCOSA)"
+    },
+    "deliveryLocation": "Goldfields TVET College -  - Welkom - ",
+    "procurementMethod": "open",
+    "specialConditions": "N/A",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Proposal",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  },
+  {
+   "id": "ocds-9t57fa-145939-2026-02-01T00:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "date": "2026-02-01T00:00:00Z",
+   "ocid": "ocds-9t57fa-145939",
+   "buyer": {
+    "id": "551",
+    "name": "Public Protector South Africa"
+   },
+   "tender": {
+    "id": "145939",
+    "title": "PPSA2025/26 RFQ61",
+    "value": {
+     "amount": 0,
+     "currency": "ZAR"
+    },
+    "status": "complete",
+    "category": "Security and investigation activities",
+    "province": "National",
+    "documents": [
+     {
+      "id": "1f1b352f-33ba-463d-a966-56a97295b7b8",
+      "url": "https://www.etenders.gov.za/home/Download?blobName=1f1b352f-33ba-463d-a966-56a97295b7b8.pdf&downloadedFileName=Appoint%20of%20service%20provider%20for%20Kimberly%20Alarms%20system.pdf",
+      "title": "Appoint of service provider for Kimberly Alarms system.pdf",
+      "format": "pdf",
+      "language": "en",
+      "description": "Appoint of service provider for Kimberly Alarms system.pdf",
+      "dateModified": "2026-02-01T15:35:30Z",
+      "documentType": "basic",
+      "datePublished": "2026-02-01T15:35:30Z"
+     }
+    ],
+    "description": "APPOINTMENT OF SERVICE PROVIDER FOR ALARM SYSTEM INSTALLATION INCLUDING 24/7 MONITORING AND ARMED RESPONSE FOR THE PUBLIC PROTECTOR IN KIMBERLY PROVINCIAL OFFICE FOR PERIOD OF THREE YEARS.",
+    "tenderPeriod": {
+     "endDate": "2026-02-06T14:00:00Z",
+     "startDate": "2026-02-01T00:00:00Z"
+    },
+    "contactPerson": {
+     "name": "Contact 40",
+     "email": "buyer40@example.gov.za",
+     "telephoneNumber": "012 000 1039"
+    },
+    "briefingSession": {
+     "date": "0001-01-01T00:00:00Z",
+     "venue": "N/A",
+     "isSession": false,
+     "compulsory": false
+    },
+    "procuringEntity": {
+     "id": "551",
+     "name": "Public Protector South Africa"
+    },
+    "deliveryLocation": "48 Sydney Street, Ewing building Kimberley  - kimberly - kimberly - 8300",
+    "procurementMethod": "open",
+    "specialConditions": "NB: The administrative error on the description was corrected. ",
+    "mainProcurementCategory": "services",
+    "procurementMethodDetails": "Request for Quotation",
+    "additionalProcurementCategories": [
+     "services"
+    ]
+   },
+   "language": "en-za",
+   "planning": {
+    "budget": {
+     "description": " - "
+    },
+    "rationale": ""
+   },
+   "initiationType": "tender"
+  }
+ ]
+}
